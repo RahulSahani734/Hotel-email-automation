@@ -1,0 +1,208 @@
+2026-03-25 13:22:09  INFO     Hotels to contact : 3
+2026-03-25 13:22:09  INFO     Sender            : Ravi Kumar <your_email@gmail.com>
+2026-03-25 13:22:09  INFO     Room              : Deluxe Double Room × 2
+2026-03-25 13:22:09  INFO     Dates             : 2026-04-10 → 2026-04-13
+2026-03-25 13:22:09  INFO     Wait duration     : 5 hours
+
+2026-03-25 13:22:09  INFO     
+──────────────────────────────────────────────────
+2026-03-25 13:22:09  INFO     Sending initial emails to 3 hotel(s)...
+2026-03-25 13:22:09  INFO     ──────────────────────────────────────────────────
+2026-03-25 13:22:11  ERROR    ✗ Gmail authentication failed. Check SENDER_EMAIL and GMAIL_PASSWORD in config.py.
+2026-03-25 13:22:13  ERROR    ✗ Gmail authentication failed. Check SENDER_EMAIL and GMAIL_PASSWORD in config.py.
+2026-03-25 13:22:15  ERROR    ✗ Gmail authentication failed. Check SENDER_EMAIL and GMAIL_PASSWORD in config.py.
+2026-03-25 13:22:15  INFO     
+Summary: 0 sent, 3 failed.
+2026-03-25 13:22:15  INFO     Timer started. Will check inbox at: 2026-03-25 18:22:15
+2026-03-25 13:22:15  INFO     You can manually mark replies using:  python main.py --mark-replied <email>
+2026-03-25 13:22:15  INFO     Press Ctrl+C to skip the wait and proceed immediately.
+
+2026-03-25 13:22:20  INFO     No pending hotels to check.
+2026-03-25 13:22:20  INFO     🎉 All hotels have replied!
+2026-03-25 13:22:20  INFO     📱 WhatsApp alert opened → +919876543210
+2026-03-25 13:22:20  INFO        Non-replied count: 0
+2026-03-25 13:22:43  INFO     ✓ All hotels replied — no follow-up needed.
+2026-03-25 13:29:01  INFO     Hotels to contact : 3
+2026-03-25 13:29:01  INFO     Sender            : Rahul Sahani <rahulsgnr2022@gmail.com>
+2026-03-25 13:29:01  INFO     Room              : Deluxe Double Room × 2
+2026-03-25 13:29:01  INFO     Dates             : 2026-04-10 → 2026-04-13
+2026-03-25 13:29:01  INFO     Wait duration     : 0.1 hours
+
+2026-03-25 13:29:01  INFO     
+──────────────────────────────────────────────────
+2026-03-25 13:29:01  INFO     Sending initial emails to 3 hotel(s)...
+2026-03-25 13:29:01  INFO     ──────────────────────────────────────────────────
+2026-03-25 13:29:04  ERROR    ✗ Gmail authentication failed. Check SENDER_EMAIL and GMAIL_PASSWORD in config.py.
+2026-03-25 13:29:06  ERROR    ✗ Gmail authentication failed. Check SENDER_EMAIL and GMAIL_PASSWORD in config.py.
+2026-03-25 13:29:08  ERROR    ✗ Gmail authentication failed. Check SENDER_EMAIL and GMAIL_PASSWORD in config.py.
+2026-03-25 13:29:08  INFO     
+Summary: 0 sent, 1 failed.
+2026-03-25 13:29:08  INFO     Timer started. Will check inbox at: 2026-03-25 13:35:08
+2026-03-25 13:29:08  INFO     You can manually mark replies using:  python main.py --mark-replied <email>
+2026-03-25 13:29:08  INFO     Press Ctrl+C to skip the wait and proceed immediately.
+
+2026-03-25 13:35:08  INFO     No pending hotels to check.
+2026-03-25 13:35:08  INFO     🎉 All hotels have replied!
+2026-03-25 13:35:08  INFO     📱 WhatsApp alert opened → +917340008831
+2026-03-25 13:35:08  INFO        Non-replied count: 0
+2026-03-25 13:37:04  INFO     ✓ All hotels replied — no follow-up needed.
+2026-03-25 13:40:40  INFO     Hotels to contact : 3
+2026-03-25 13:40:40  INFO     Sender            : Rahul Sahani <rahulsahani.g36python@gmail.com>
+2026-03-25 13:40:40  INFO     Room              : Deluxe Double Room × 2
+2026-03-25 13:40:40  INFO     Dates             : 2026-04-10 → 2026-04-13
+2026-03-25 13:40:40  INFO     Wait duration     : 0.1 hours
+
+2026-03-25 13:40:40  INFO     
+──────────────────────────────────────────────────
+2026-03-25 13:40:40  INFO     Sending initial emails to 3 hotel(s)...
+2026-03-25 13:40:40  INFO     ──────────────────────────────────────────────────
+2026-03-25 13:40:43  ERROR    ✗ Gmail authentication failed. Check SENDER_EMAIL and GMAIL_PASSWORD in config.py.
+2026-03-25 13:40:45  ERROR    ✗ Gmail authentication failed. Check SENDER_EMAIL and GMAIL_PASSWORD in config.py.
+2026-03-25 13:40:48  ERROR    ✗ Gmail authentication failed. Check SENDER_EMAIL and GMAIL_PASSWORD in config.py.
+2026-03-25 13:40:48  INFO     
+Summary: 0 sent, 1 failed.
+2026-03-25 13:40:48  INFO     Timer started. Will check inbox at: 2026-03-25 13:46:48
+2026-03-25 13:40:48  INFO     You can manually mark replies using:  python main.py --mark-replied <email>
+2026-03-25 13:40:48  INFO     Press Ctrl+C to skip the wait and proceed immediately.
+
+2026-03-25 13:42:02  INFO     No pending hotels to check.
+2026-03-25 13:42:02  INFO     🎉 All hotels have replied!
+2026-03-25 13:42:02  INFO     📱 WhatsApp alert opened → +917340008831
+2026-03-25 13:42:02  INFO        Non-replied count: 0
+2026-03-25 13:51:07  INFO     Follow-up emails skipped.
+2026-03-25 13:51:10  INFO     Hotels to contact : 3
+2026-03-25 13:51:10  INFO     Sender            : Rahul Sahani <rahulsgnr2022@gmail.com>
+2026-03-25 13:51:10  INFO     Room              : Deluxe Double Room × 2
+2026-03-25 13:51:10  INFO     Dates             : 2026-04-10 → 2026-04-13
+2026-03-25 13:51:10  INFO     Wait duration     : 0.1 hours
+
+2026-03-25 13:51:10  INFO     
+──────────────────────────────────────────────────
+2026-03-25 13:51:10  INFO     Sending initial emails to 3 hotel(s)...
+2026-03-25 13:51:10  INFO     ──────────────────────────────────────────────────
+2026-03-25 13:51:12  ERROR    ✗ Gmail authentication failed. Check SENDER_EMAIL and GMAIL_PASSWORD in config.py.
+2026-03-25 13:51:14  ERROR    ✗ Gmail authentication failed. Check SENDER_EMAIL and GMAIL_PASSWORD in config.py.
+2026-03-25 13:51:16  ERROR    ✗ Gmail authentication failed. Check SENDER_EMAIL and GMAIL_PASSWORD in config.py.
+2026-03-25 13:51:16  INFO     
+Summary: 0 sent, 1 failed.
+2026-03-25 13:51:16  INFO     Timer started. Will check inbox at: 2026-03-25 13:57:16
+2026-03-25 13:51:16  INFO     You can manually mark replies using:  python main.py --mark-replied <email>
+2026-03-25 13:51:16  INFO     Press Ctrl+C to skip the wait and proceed immediately.
+
+2026-03-25 13:57:16  INFO     No pending hotels to check.
+2026-03-25 13:57:16  INFO     🎉 All hotels have replied!
+2026-03-25 13:57:16  INFO     📱 WhatsApp alert opened → +917340008831
+2026-03-25 13:57:16  INFO        Non-replied count: 0
+2026-03-25 14:07:36  INFO     Follow-up emails skipped.
+2026-03-25 14:07:38  INFO     Hotels to contact : 3
+2026-03-25 14:07:38  INFO     Sender            : Rahul Sahani <rahulsgnr2022@gmail.com>
+2026-03-25 14:07:38  INFO     Room              : Deluxe Double Room × 2
+2026-03-25 14:07:38  INFO     Dates             : 2026-04-10 → 2026-04-13
+2026-03-25 14:07:38  INFO     Wait duration     : 0.1 hours
+
+2026-03-25 14:07:38  INFO     
+──────────────────────────────────────────────────
+2026-03-25 14:07:38  INFO     Sending initial emails to 3 hotel(s)...
+2026-03-25 14:07:38  INFO     ──────────────────────────────────────────────────
+2026-03-25 14:07:41  ERROR    ✗ Gmail authentication failed. Check SENDER_EMAIL and GMAIL_PASSWORD in config.py.
+2026-03-25 14:07:43  ERROR    ✗ Gmail authentication failed. Check SENDER_EMAIL and GMAIL_PASSWORD in config.py.
+2026-03-25 14:07:45  ERROR    ✗ SMTP error for Srinivasam Heritage: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b0836b6dc8sm181066785ad.82 - gsmtp')
+2026-03-25 14:07:45  INFO     
+Summary: 0 sent, 1 failed.
+2026-03-25 14:07:45  INFO     Timer started. Will check inbox at: 2026-03-25 14:13:45
+2026-03-25 14:07:45  INFO     You can manually mark replies using:  python main.py --mark-replied <email>
+2026-03-25 14:07:45  INFO     Press Ctrl+C to skip the wait and proceed immediately.
+
+2026-03-25 14:07:46  INFO     No pending hotels to check.
+2026-03-25 14:07:46  INFO     🎉 All hotels have replied!
+2026-03-25 14:07:46  INFO     📱 WhatsApp alert opened → +917340008831
+2026-03-25 14:07:46  INFO        Non-replied count: 0
+2026-03-25 14:07:55  INFO     Follow-up emails skipped.
+2026-03-25 14:08:06  INFO     Hotels to contact : 3
+2026-03-25 14:08:06  INFO     Sender            : Rahul Sahani <rahulsgnr2022@gmail.com>
+2026-03-25 14:08:06  INFO     Room              : Deluxe Double Room × 2
+2026-03-25 14:08:06  INFO     Dates             : 2026-04-10 → 2026-04-13
+2026-03-25 14:08:06  INFO     Wait duration     : 0.1 hours
+
+2026-03-25 14:08:06  INFO     
+──────────────────────────────────────────────────
+2026-03-25 14:08:06  INFO     Sending initial emails to 3 hotel(s)...
+2026-03-25 14:08:06  INFO     ──────────────────────────────────────────────────
+2026-03-25 14:08:08  ERROR    ✗ Gmail authentication failed. Check SENDER_EMAIL and GMAIL_PASSWORD in config.py.
+2026-03-25 14:08:10  ERROR    ✗ Gmail authentication failed. Check SENDER_EMAIL and GMAIL_PASSWORD in config.py.
+2026-03-25 14:08:13  ERROR    ✗ Gmail authentication failed. Check SENDER_EMAIL and GMAIL_PASSWORD in config.py.
+2026-03-25 14:08:13  INFO     
+Summary: 0 sent, 1 failed.
+2026-03-25 14:08:13  INFO     Timer started. Will check inbox at: 2026-03-25 14:14:13
+2026-03-25 14:08:13  INFO     You can manually mark replies using:  python main.py --mark-replied <email>
+2026-03-25 14:08:13  INFO     Press Ctrl+C to skip the wait and proceed immediately.
+
+2026-03-25 14:10:53  INFO     No pending hotels to check.
+2026-03-25 14:10:53  INFO     🎉 All hotels have replied!
+2026-03-25 14:10:53  INFO     📱 WhatsApp alert opened → +917340008831
+2026-03-25 14:10:53  INFO        Non-replied count: 0
+2026-03-25 14:11:06  INFO     Follow-up emails skipped.
+2026-03-25 14:11:08  INFO     Hotels to contact : 3
+2026-03-25 14:11:08  INFO     Sender            : Rahul Sahani <rahulsgnr2022@gmail.com>
+2026-03-25 14:11:08  INFO     Room              : Deluxe Double Room × 2
+2026-03-25 14:11:08  INFO     Dates             : 2026-04-10 → 2026-04-13
+2026-03-25 14:11:08  INFO     Wait duration     : 0.1 hours
+
+2026-03-25 14:11:08  INFO     
+──────────────────────────────────────────────────
+2026-03-25 14:11:08  INFO     Sending initial emails to 3 hotel(s)...
+2026-03-25 14:11:08  INFO     ──────────────────────────────────────────────────
+2026-03-25 14:11:11  INFO     ✓ Email sent → The Grand Palace Hotel <rudraksh8107@gmail.com>
+2026-03-25 14:11:15  INFO     ✓ Email sent → Bliss Inn & Suites <rudraksh8107@gmail.com>
+2026-03-25 14:11:18  INFO     ✓ Email sent → Srinivasam Heritage <rudraksh8107@gmail.com>
+2026-03-25 14:11:18  INFO     
+Summary: 1 sent, 0 failed.
+2026-03-25 14:11:18  INFO     Timer started. Will check inbox at: 2026-03-25 14:17:18
+2026-03-25 14:11:18  INFO     You can manually mark replies using:  python main.py --mark-replied <email>
+2026-03-25 14:11:18  INFO     Press Ctrl+C to skip the wait and proceed immediately.
+
+2026-03-25 14:17:18  INFO     Checking inbox for replies from 1 hotel(s)...
+2026-03-25 14:18:59  INFO     No new replies found in inbox.
+2026-03-25 14:19:00  INFO     ⚠  1 hotel(s) have NOT replied:
+2026-03-25 14:19:00  INFO        • Srinivasam Heritage (Tirupati) — 9988776655
+2026-03-25 14:19:00  INFO     📱 WhatsApp alert opened → +917340008831
+2026-03-25 14:19:00  INFO        Non-replied count: 1
+2026-03-25 14:22:39  INFO     Follow-up emails skipped.
+2026-03-25 14:22:41  INFO     Hotels to contact : 3
+2026-03-25 14:22:41  INFO     Sender            : Rahul Sahani <rahulsgnr2022@gmail.com>
+2026-03-25 14:22:41  INFO     Room              : Deluxe Double Room × 2
+2026-03-25 14:22:41  INFO     Dates             : 2026-04-10 → 2026-04-13
+2026-03-25 14:22:41  INFO     Wait duration     : 0.1 hours
+
+2026-03-25 14:22:41  INFO     
+──────────────────────────────────────────────────
+2026-03-25 14:22:41  INFO     Sending initial emails to 3 hotel(s)...
+2026-03-25 14:22:41  INFO     ──────────────────────────────────────────────────
+2026-03-25 14:22:44  INFO     ✓ Email sent → The Grand Palace Hotel <rudraksh8107@gmail.com>
+2026-03-25 14:22:47  INFO     ✓ Email sent → Bliss Inn & Suites <rahulsahani734000@gmail.com>
+2026-03-25 14:22:51  INFO     ✓ Email sent → Srinivasam Heritage <rahulsahani.g36python@gmail.com>
+2026-03-25 14:22:51  INFO     
+Summary: 3 sent, 0 failed.
+2026-03-25 14:22:51  INFO     Timer started. Will check inbox at: 2026-03-25 14:28:51
+2026-03-25 14:22:51  INFO     You can manually mark replies using:  python main.py --mark-replied <email>
+2026-03-25 14:22:51  INFO     Press Ctrl+C to skip the wait and proceed immediately.
+
+2026-03-25 14:28:51  INFO     Checking inbox for replies from 3 hotel(s)...
+2026-03-25 14:28:54  INFO     ✓ Marked as replied: Srinivasam Heritage
+2026-03-25 14:28:54  INFO     ✓ Reply detected from: Srinivasam Heritage <rahulsahani.g36python@gmail.com>
+2026-03-25 14:28:54  INFO       Subject: Re: Room Enquiry — Booking Request
+2026-03-25 14:30:22  INFO     Found 1 new reply(ies).
+2026-03-25 14:30:22  INFO     ⚠  2 hotel(s) have NOT replied:
+2026-03-25 14:30:22  INFO        • The Grand Palace Hotel (Tirupati) — 0877-2234567
+2026-03-25 14:30:22  INFO        • Bliss Inn & Suites (Tirupati) — 9876543210
+2026-03-25 14:30:22  INFO     📱 WhatsApp alert opened → +917340008831
+2026-03-25 14:30:22  INFO        Non-replied count: 2
+2026-03-25 14:34:10  INFO     Sending follow-up to 2 hotel(s)...
+2026-03-25 14:34:10  INFO     
+──────────────────────────────────────────────────
+2026-03-25 14:34:10  INFO     Sending follow-up emails to 2 hotel(s)...
+2026-03-25 14:34:10  INFO     ──────────────────────────────────────────────────
+2026-03-25 14:34:13  INFO     ✓ Email sent → The Grand Palace Hotel <rudraksh8107@gmail.com>
+2026-03-25 14:34:17  INFO     ✓ Email sent → Bliss Inn & Suites <rahulsahani734000@gmail.com>
+2026-03-25 14:34:17  INFO     
+Summary: 2 sent, 0 failed.

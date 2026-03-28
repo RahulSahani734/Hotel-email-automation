@@ -1,0 +1,38 @@
+{
+  "sent_at": "2026-03-25T14:22:41",
+  "hotels": {
+    "rudraksh8107@gmail.com": {
+      "name": "The Grand Palace Hotel",
+      "city": "Tirupati",
+      "phone": "0877-2234567",
+      "sent": true,
+      "replied": false,
+      "sent_at": "2026-03-25T14:22:51",
+      "replied_at": null,
+      "followup_sent": true,
+      "followup_sent_at": "2026-03-25T14:34:17"
+    },
+    "rahulsahani734000@gmail.com": {
+      "name": "Bliss Inn & Suites",
+      "city": "Tirupati",
+      "phone": "9876543210",
+      "sent": true,
+      "replied": false,
+      "sent_at": "2026-03-25T14:22:51",
+      "replied_at": null,
+      "followup_sent": true,
+      "followup_sent_at": "2026-03-25T14:34:17"
+    },
+    "rahulsahani.g36python@gmail.com": {
+      "name": "Srinivasam Heritage",
+      "city": "Tirupati",
+      "phone": "9988776655",
+      "sent": true,
+      "replied": true,
+      "sent_at": "2026-03-25T14:22:51",
+      "replied_at": "2026-03-25T14:28:54",
+      "followup_sent": false,
+      "followup_sent_at": null
+    }
+  }
+}
