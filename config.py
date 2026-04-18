@@ -11,7 +11,7 @@ SENDER_EMAIL   = "rahulsgnr2022@gmail.com"
 
 # Use your Gmail password (enable "Less secure app access" first)
 # Steps: myaccount.google.com → Security → Less secure app access → Turn ON
-GMAIL_PASSWORD = "eicf pvih nyfh tvkh"
+GMAIL_PASSWORD = "eicfzx pvihx nyfhx tvkhx"
 
 # ─────────────────────────────────────────────
 #  YOUR WHATSAPP (via wa.me link — opens browser)
