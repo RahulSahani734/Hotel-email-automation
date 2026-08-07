@@ -1,6 +1,6 @@
 """
 emailer.py — Builds and sends emails via Gmail SMTP (SSL)
-"""
+"""# only works with Gmail accounts, not other email providers
 
 import smtplib
 import logging
